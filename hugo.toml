@@ -1,0 +1,8 @@
+baseURL="https://silicon-drive-post.pages.dev/"
+title="Silicon Drive Post — Future Mobility"
+languageCode="en-us"
+[params]
+description="E-bikes, autonomous driving and urban transport tech — independent guides, comparisons and tools."
+accent="#ffd166"
+[markup.goldmark.renderer]
+unsafe=true
